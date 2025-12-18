@@ -1,0 +1,22 @@
+# 核心依赖
+torch>=1.12.0
+torch-geometric>=2.0.0
+
+# 文本特征提取
+sentence-transformers>=2.2.0
+
+# 社区检测
+python-louvain>=0.16
+networkx>=2.8
+
+# 数据处理
+numpy>=1.21.0
+scikit-learn>=1.0.0
+
+# 工具
+tqdm>=4.64.0
+
+# 可选：用于更好的性能
+# 如果使用 CUDA，确保安装对应版本的 PyTorch
+# 例如：pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+
